@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1180" viewBox="0 0 1400 1180" role="img" aria-labelledby="title description">
+  <title id="title">Playwright Locator Cheat Sheet</title>
+  <desc id="description">A visual reference for eight Playwright locator methods, what they match, and example code.</desc>
+  <rect width="1400" height="1180" fill="#f4f1ea"/>
+  <rect width="1400" height="18" fill="#b13b47"/>
+  <text x="72" y="78" fill="#b13b47" font-family="Georgia, serif" font-size="18" font-weight="700" letter-spacing="1">PLAYWRIGHT REFERENCE</text>
+  <text x="72" y="145" fill="#17211c" font-family="Georgia, serif" font-size="54" font-weight="700">Locator Cheat Sheet</text>
+  <text x="72" y="187" fill="#53605a" font-family="Arial, sans-serif" font-size="21">Pick a locator by how a user or the page identifies the element.</text>
+
+  <g font-family="Arial, sans-serif">
+    <g>
+      <rect x="72" y="228" width="610" height="195" rx="4" fill="#ffffff" stroke="#d7d9d2" stroke-width="2"/>
+      <rect x="72" y="228" width="8" height="195" fill="#b13b47"/>
+      <text x="104" y="265" fill="#b13b47" font-size="14" font-weight="700" letter-spacing="1">USER-FACING</text>
+      <text x="104" y="304" fill="#17211c" font-family="Consolas, monospace" font-size="27" font-weight="700">getByRole()</text>
+      <text x="104" y="340" fill="#39463f" font-size="19">Accessible role and optional accessible name</text>
+      <text x="104" y="383" fill="#17211c" font-family="Consolas, monospace" font-size="16">page.getByRole('button', { name: 'Sign in' })</text>
+    </g>
+    <g>
+      <rect x="718" y="228" width="610" height="195" rx="4" fill="#ffffff" stroke="#d7d9d2" stroke-width="2"/>
+      <rect x="718" y="228" width="8" height="195" fill="#477b70"/>
+      <text x="750" y="265" fill="#477b70" font-size="14" font-weight="700" letter-spacing="1">FORM LABEL</text>
+      <text x="750" y="304" fill="#17211c" font-family="Consolas, monospace" font-size="27" font-weight="700">getByLabel()</text>
+      <text x="750" y="340" fill="#39463f" font-size="19">A form control's associated label</text>
+      <text x="750" y="383" fill="#17211c" font-family="Consolas, monospace" font-size="16">page.getByLabel('Email address')</text>
+    </g>
+    <g>
+      <rect x="72" y="443" width="610" height="195" rx="4" fill="#ffffff" stroke="#d7d9d2" stroke-width="2"/>
+      <rect x="72" y="443" width="8" height="195" fill="#477b70"/>
+      <text x="104" y="480" fill="#477b70" font-size="14" font-weight="700" letter-spacing="1">FORM FIELD</text>
+      <text x="104" y="519" fill="#17211c" font-family="Consolas, monospace" font-size="27" font-weight="700">getByPlaceholder()</text>
+      <text x="104" y="555" fill="#39463f" font-size="19">Placeholder text shown inside a field</text>
+      <text x="104" y="598" fill="#17211c" font-family="Consolas, monospace" font-size="16">page.getByPlaceholder('Enter email ID')</text>
+    </g>
+    <g>
+      <rect x="718" y="443" width="610" height="195" rx="4" fill="#ffffff" stroke="#d7d9d2" stroke-width="2"/>
+      <rect x="718" y="443" width="8" height="195" fill="#b13b47"/>
+      <text x="750" y="480" fill="#b13b47" font-size="14" font-weight="700" letter-spacing="1">VISIBLE CONTENT</text>
+      <text x="750" y="519" fill="#17211c" font-family="Consolas, monospace" font-size="27" font-weight="700">getByText()</text>
+      <text x="750" y="555" fill="#39463f" font-size="19">Visible text on the page</text>
+      <text x="750" y="598" fill="#17211c" font-family="Consolas, monospace" font-size="16">page.getByText('Forgot password?')</text>
+    </g>
+    <g>
+      <rect x="72" y="658" width="610" height="195" rx="4" fill="#ffffff" stroke="#d7d9d2" stroke-width="2"/>
+      <rect x="72" y="658" width="8" height="195" fill="#477b70"/>
+      <text x="104" y="695" fill="#477b70" font-size="14" font-weight="700" letter-spacing="1">IMAGE</text>
+      <text x="104" y="734" fill="#17211c" font-family="Consolas, monospace" font-size="27" font-weight="700">getByAltText()</text>
+      <text x="104" y="770" fill="#39463f" font-size="19">Image's alternative text (alt)</text>
+      <text x="104" y="813" fill="#17211c" font-family="Consolas, monospace" font-size="16">page.getByAltText('Company logo')</text>
+    </g>
+    <g>
+      <rect x="718" y="658" width="610" height="195" rx="4" fill="#ffffff" stroke="#d7d9d2" stroke-width="2"/>
+      <rect x="718" y="658" width="8" height="195" fill="#477b70"/>
+      <text x="750" y="695" fill="#477b70" font-size="14" font-weight="700" letter-spacing="1">TITLE ATTRIBUTE</text>
+      <text x="750" y="734" fill="#17211c" font-family="Consolas, monospace" font-size="27" font-weight="700">getByTitle()</text>
+      <text x="750" y="770" fill="#39463f" font-size="19">The element's title attribute</text>
+      <text x="750" y="813" fill="#17211c" font-family="Consolas, monospace" font-size="16">page.getByTitle('Close')</text>
+    </g>
+    <g>
+      <rect x="72" y="873" width="610" height="195" rx="4" fill="#ffffff" stroke="#d7d9d2" stroke-width="2"/>
+      <rect x="72" y="873" width="8" height="195" fill="#3b6fb6"/>
+      <text x="104" y="910" fill="#3b6fb6" font-size="14" font-weight="700" letter-spacing="1">TEST ATTRIBUTE</text>
+      <text x="104" y="949" fill="#17211c" font-family="Consolas, monospace" font-size="27" font-weight="700">getByTestId()</text>
+      <text x="104" y="985" fill="#39463f" font-size="19">Test ID attribute; defaults to data-testid</text>
+      <text x="104" y="1028" fill="#17211c" font-family="Consolas, monospace" font-size="16">page.getByTestId('login-button')</text>
+    </g>
+    <g>
+      <rect x="718" y="873" width="610" height="195" rx="4" fill="#ffffff" stroke="#d7d9d2" stroke-width="2"/>
+      <rect x="718" y="873" width="8" height="195" fill="#3b6fb6"/>
+      <text x="750" y="910" fill="#3b6fb6" font-size="14" font-weight="700" letter-spacing="1">CSS / XPATH</text>
+      <text x="750" y="949" fill="#17211c" font-family="Consolas, monospace" font-size="27" font-weight="700">locator()</text>
+      <text x="750" y="985" fill="#39463f" font-size="19">CSS, XPath, or another supported selector</text>
+      <text x="750" y="1028" fill="#17211c" font-family="Consolas, monospace" font-size="16">page.locator('input[name="username"]')</text>
+    </g>
+  </g>
+  <text x="72" y="1125" fill="#53605a" font-family="Arial, sans-serif" font-size="17">Tip: prefer role and label locators when they describe the element clearly.</text>
+  <text x="1328" y="1125" fill="#b13b47" text-anchor="end" font-family="Georgia, serif" font-size="17" font-weight="700">PLAYWRIGHT</text>
+</svg>
