@@ -9,7 +9,7 @@ A hands-on Playwright and TypeScript learning repository covering browser automa
 Introduces a basic Playwright test, navigation, and page assertions. It demonstrates how to open a web page and verify its title.
 
 ```powershell
-npx playwright test tests/01_Playwright_Basics
+npx playwright test tests/01-playwright-basics
 ```
 
 ## Chapter 02: Test Annotations
@@ -19,7 +19,7 @@ npx playwright test tests/01_Playwright_Basics
 Demonstrates `skip`, `only`, `fail`, `fixme`, and `slow` annotations. It also shows how tests can change behavior for a specific browser or timeout.
 
 ```powershell
-npx playwright test tests/02_Test_Annotations
+npx playwright test tests/02-test-annotations
 ```
 
 ## Chapter 03: Playwright Codegen
@@ -30,7 +30,7 @@ Records browser interactions and converts them into Playwright TypeScript action
 
 ```powershell
 npx playwright codegen https://app.thetestingacademy.com/playwright/ttacart/
-npx playwright test tests/03_Playwright_Codegen --headed
+npx playwright test tests/03-playwright-codegen --headed
 ```
 
 ## Chapter 04: Browser, Context, and Page
@@ -40,7 +40,7 @@ npx playwright test tests/03_Playwright_Codegen --headed
 Explores Playwright's browser hierarchy: browser process, browser context, page/tab, and cleanup in reverse order.
 
 ```powershell
-npx playwright test tests/04_BCP_Browser_BrowserContext_Page
+npx playwright test tests/04-browser-browser-context-page
 ```
 
 ## Chapter 05: Locator Commands
@@ -50,7 +50,7 @@ npx playwright test tests/04_BCP_Browser_BrowserContext_Page
 Covers navigation, locator strategies, CSS selectors, form filling, click actions, waits, error text retrieval, and assertions.
 
 ```powershell
-npx playwright test tests/05_Locator_Commands --headed
+npx playwright test tests/05-locator-commands --headed
 ```
 
 ## Setup
@@ -69,7 +69,7 @@ npx playwright test
 Run one Chromium test by name:
 
 ```powershell
-npx playwright test tests/05_Locator_Commands/10_Project_VWO.spec.ts --project=chromium --headed
+npx playwright test tests/05-locator-commands/10-navigation.spec.ts --project=chromium --headed
 ```
 
 ## Generate and View the HTML Report
