@@ -1,3 +1,7 @@
+// Test description:
+// Action: Open a popup tab and close it
+// Input: Open anchor button
+// Expected: Popup heading Hello from the popup tab is visible and parent content remains
 import {test, expect, Locator, Page} from '@playwright/test';
 
 test('Navigate to a different window by clicking a button', async({page})=>{

@@ -1,3 +1,7 @@
+// Test description:
+// Action: Submit the VWO signup form
+// Input: Email lav@gmail.com
+// Expected: The invalid email or signup validation message is displayed
 import { test, expect } from '@playwright/test';
 
 test('Verify Error message in the VWO login page', async ({ page }) => {

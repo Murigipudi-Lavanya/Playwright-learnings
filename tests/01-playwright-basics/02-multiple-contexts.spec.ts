@@ -1,3 +1,7 @@
+// Test description:
+// Action: Open and compare separate browser contexts
+// Input: VWO login URL in user and admin contexts
+// Expected: Each context remains isolated with its own page state
 /*  context -- on a browser different user profiles
 examples - one context can be user and another can be admin
 */

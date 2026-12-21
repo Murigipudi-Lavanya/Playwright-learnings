@@ -1,3 +1,7 @@
+// Test description:
+// Action: Read data from webtable rows
+// Input: The AwesomeQA webtable page
+// Expected: Row and column values are retrieved correctly
 import { test, expect } from '@playwright/test';
 
 test('Verify the TestCase', async ({ page }) => {

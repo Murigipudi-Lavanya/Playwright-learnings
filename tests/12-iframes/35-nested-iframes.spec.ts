@@ -1,3 +1,7 @@
+// Test description:
+// Action: Enter values in nested frames
+// Input: Aishwarya Rai, Wife and Playwright
+// Expected: Each nested frame field accepts the supplied value
 import{test, expect, Locator, FrameLocator} from '@playwright/test';
 
 test("Nested Iframes", async({page})=>{

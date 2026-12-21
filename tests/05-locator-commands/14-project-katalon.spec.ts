@@ -1,3 +1,7 @@
+// Test description:
+// Action: Open appointment booking and enter credentials
+// Input: Username John Doe and password ThisIsNotAPassword
+// Expected: The appointment page opens after successful login
 import {test, expect, Locator} from '@playwright/test';
 
 test('Make Appointment', async ({page}) => {

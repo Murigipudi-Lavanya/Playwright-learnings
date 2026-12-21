@@ -1,3 +1,7 @@
+// Test description:
+// Action: Record and execute a TTA cart login
+// Input: Username standard_user and password tta_secret
+// Expected: The user proceeds past the login step
 // on terminal -- npx playwright codegen https://app.thetestingacademy.com/playwright/ttacart/
 import { test, expect } from '@playwright/test';
 

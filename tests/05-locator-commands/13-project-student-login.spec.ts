@@ -1,3 +1,7 @@
+// Test description:
+// Action: Fill and submit the student login form
+// Input: Email lavu.smile@gmail.com and password 123456
+// Expected: The login form submission completes
 import {test, expect, type Locator} from '@playwright/test';
 
 test('Student Login', async ({ page }) => {

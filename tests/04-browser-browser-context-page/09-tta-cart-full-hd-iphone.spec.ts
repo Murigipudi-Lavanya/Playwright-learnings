@@ -1,3 +1,7 @@
+// Test description:
+// Action: Open VWO in desktop and mobile contexts
+// Input: Desktop viewport and iPhone/mobile viewport
+// Expected: The VWO login page opens correctly in both contexts
 import { test, expect} from '@playwright/test'
 
 test('TC with the with Full HD', async({ browser})=>{

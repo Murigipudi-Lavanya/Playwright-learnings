@@ -1,3 +1,7 @@
+// Test description:
+// Action: Submit invalid VWO login credentials
+// Input: Email abc@gmail.com and password 123
+// Expected: The email and password mismatch error is displayed
 // Task 1- https://app.wingify.com, enter username,password, click submit.
 // Capture the error message and verify.
 

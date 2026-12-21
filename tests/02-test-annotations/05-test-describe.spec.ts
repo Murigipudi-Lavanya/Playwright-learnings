@@ -1,3 +1,7 @@
+// Test description:
+// Action: Group login tests under a test suite
+// Input: Valid credentials and invalid password cases
+// Expected: The suite contains and executes the grouped test scenarios
 /*
 Describe block is used to group tests together. It can be nested and 
 can contain hooks, tests, and other describe blocks. The describe 

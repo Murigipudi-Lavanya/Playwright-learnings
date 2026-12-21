@@ -1,3 +1,7 @@
+// Test description:
+// Action: Navigate webtable pages and locate an employee
+// Input: Employee Luca Greco
+// Expected: A matching row for Luca Greco is found
 import {test, expect, Locator} from '@playwright/test';
 
 test('Get Luca employee details', async({page})=>{

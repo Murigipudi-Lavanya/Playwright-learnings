@@ -1,3 +1,7 @@
+// Test description:
+// Action: Verify browser context and page behavior
+// Input: Playwright browser setup
+// Expected: The context and page lifecycle works correctly
 import { chromium, Browser, BrowserContext, Page } from "playwright";
 
 async function run() {

@@ -1,3 +1,7 @@
+// Test description:
+// Action: Launch a browser, create a context and open a page
+// Input: https://example.com
+// Expected: The page loads and Playwright reports the browser title
 import { chromium, Browser, BrowserContext, Page } from "playwright";
 
 async function run() {

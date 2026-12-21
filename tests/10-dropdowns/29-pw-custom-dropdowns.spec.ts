@@ -1,3 +1,7 @@
+// Test description:
+// Action: Open custom dropdowns and select options
+// Input: TypeScript and Nuxt values
+// Expected: Each dropdown displays the selected option
 import {test, expect, Locator} from '@playwright/test';
 
 test('Custome Dropdowns', async({page})=>

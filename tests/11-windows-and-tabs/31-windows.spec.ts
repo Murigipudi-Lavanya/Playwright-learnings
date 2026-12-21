@@ -1,3 +1,7 @@
+// Test description:
+// Action: Open a popup window and return to the parent
+// Input: Click Here link
+// Expected: New Window text appears, the child closes and parent text remains visible
 //Test Scenario
 // Practice URL: https://the-internet.herokuapp.com/windows
 // 1. Open the application.

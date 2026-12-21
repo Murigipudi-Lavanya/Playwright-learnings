@@ -1,3 +1,7 @@
+// Test description:
+// Action: Interact with single, multi, creatable and grouped select boxes
+// Input: Cypress, Pytest and testing values
+// Expected: The selected values are visible in each select box
 import {test, expect, Locator} from '@playwright/test';
 
 test('5 types of ComboBox scenarios', async({page})=>{

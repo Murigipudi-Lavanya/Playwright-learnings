@@ -1,3 +1,7 @@
+// Test description:
+// Action: Navigate through webtable pages until the employee row is found
+// Input: Employee name Luca Greco
+// Expected: The matching row is found and email and country values are retrieved
 import { test, expect } from '@playwright/test';
 
 test('Verify the TestCase', async ({ page }) => {

@@ -1,3 +1,7 @@
+// Test description:
+// Action: Add and delete an employee in OrangeHRM
+// Input: Lav test employee
+// Expected: The employee is created, found and deleted
 import{test, expect, Locator} from '@playwright/test';
 
 test("Login, add user and delete that user", async({page}) =>{

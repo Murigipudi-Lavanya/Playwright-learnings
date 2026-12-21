@@ -1,3 +1,7 @@
+// Test description:
+// Action: Enter text into a JavaScript prompt alert
+// Input: Testing
+// Expected: The result displays You entered: Testing
 import{test, expect, Locator} from '@playwright/test';
 
 test('Prompt alert', async({page})=>{

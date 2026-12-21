@@ -1,3 +1,7 @@
+// Test description:
+// Action: Submit locked-out TTA cart credentials
+// Input: Username locked_out_user and password tta_secret
+// Expected: The locked-out user error message is shown
 import {test, expect, Locator} from '@playwright/test';
 
 test('TTA Cart login', async ({page}) => {

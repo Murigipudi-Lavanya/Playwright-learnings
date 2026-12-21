@@ -1,3 +1,7 @@
+// Test description:
+// Action: Log in and open appointment booking
+// Input: Username John Doe and password ThisIsNotAPassword
+// Expected: The Make Appointment heading is visible
 import { test, expect, Locator } from '@playwright/test';
 
 test('Cura Login', async ({ page }) => {

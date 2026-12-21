@@ -1,3 +1,7 @@
+// Test description:
+// Action: Trigger and accept a JavaScript confirmation alert
+// Input: Click for JS Confirm
+// Expected: The result displays You clicked: Ok
 import{test, expect, Locator} from '@playwright/test';
 
 test('Confirmation alert', async({page})=>{

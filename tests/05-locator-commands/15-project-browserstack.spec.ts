@@ -1,3 +1,7 @@
+// Test description:
+// Action: Complete the BrowserStack demo checkout
+// Input: User credentials, product and shipping details
+// Expected: The order placed success message is displayed
 import {test, expect, Locator} from '@playwright/test';
 
 test('Verify the order placed message', async ({page}) => {

@@ -1,3 +1,7 @@
+// Test description:
+// Action: Search for an employee in the web table
+// Input: An employee name or table filter value
+// Expected: Only matching employee rows are returned
 import {test, expect, Locator} from '@playwright/test';
 
 

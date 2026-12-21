@@ -1,3 +1,7 @@
+// Test description:
+// Action: Fill the vehicle registration form inside an iframe
+// Input: Mini Cooper, Lavanya, A12345Z, 2010 and vehicle notes
+// Expected: The form fields accept the supplied values
 import{test, expect, Locator, FrameLocator} from '@playwright/test';
 
 test('Single Iframe', async({page})=>{

@@ -1,3 +1,7 @@
+// Test description:
+// Action: Demonstrate Playwright test annotations and skip rules
+// Input: Annotated test cases and browser conditions
+// Expected: Only applicable tests run and skipped or failing cases behave as configured
 import { test, expect} from '@playwright/test';
 
 test("Verify", async({page})=>{});

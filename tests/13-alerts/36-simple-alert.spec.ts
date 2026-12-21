@@ -1,3 +1,7 @@
+// Test description:
+// Action: Trigger a JavaScript simple alert
+// Input: Click for JS Alert
+// Expected: The dialog is accepted and the success text is displayed
 /*
 Step 1: Register for the dialog listner
 Step 2: Trigger the alert

@@ -1,3 +1,7 @@
+// Test description:
+// Action: Navigate to an application page
+// Input: The Testing Academy application URL
+// Expected: The page title or loaded page state is verified
 import { test, expect} from '@playwright/test';
 
 test('Verify the page loaded', async({page})=>{

@@ -1,3 +1,7 @@
+// Test description:
+// Action: Search and filter webtable employees
+// Input: Names or onboarding status values
+// Expected: The table displays the matching employee records
 import {test, expect, Locator, Page} from '@playwright/test';
 
 

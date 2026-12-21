@@ -1,3 +1,7 @@
+// Test description:
+// Action: Log in using Playwright locators
+// Input: test@example.com and testpassword
+// Expected: The login action completes and validation is tested
 import {test, expect, Locator} from '@playwright/test';
 
 test("VWO login page using Playwright Locators", async({page}) => {

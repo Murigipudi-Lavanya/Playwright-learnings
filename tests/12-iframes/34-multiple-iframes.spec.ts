@@ -1,3 +1,7 @@
+// Test description:
+// Action: Interact with multiple named iframes
+// Input: Side frame registration link
+// Expected: Main heading and footer text are visible
 import {test, expect, Locator, FrameLocator} from '@playwright/test';
 
 test('Multiple Iframes', async({page})=>{
